@@ -38,7 +38,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $stmt->bind_param("i", $user['id']);
             $stmt->execute();
 
-            $dashboard = $user['role'] === 'seeker' ? 'seeker_dashboard.php' : 'donar_dsahboard.php';
+            $dashboard = $user['role'] === 'seeker' ? 'seeker_dashboard.php' : 'donor_dashboard.php';
             header("Location: $dashboard");
             exit();
         } else {
